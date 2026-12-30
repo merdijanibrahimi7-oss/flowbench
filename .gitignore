@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets & private legal data (never commit real personal tax/bank data)
+.env
+.env.local
+02-compliance/private-*
+*.secret.*
+
+# Build outputs (for Phase 2 static site if a bundler is added)
+node_modules/
+dist/
+.astro/

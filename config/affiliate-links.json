@@ -1,0 +1,85 @@
+{
+  "project": "FlowBench",
+  "mode": "content_only",
+  "notes": "Schalte mode erst auf 'live' und status auf 'active', sobald DE-Compliance (Impressum/Gewerbe) und die jeweilige Partnerprogramm-Freischaltung vorliegen. Bis dahin verweisen alle Links sicher auf die normalen official_url-Adressen.",
+  "programs": {
+    "make": {
+      "name": "Make.com",
+      "category": "Visual No-Code & AI Workflow Automation",
+      "role": "primary_monetization",
+      "commission": "35% recurring for 12 months (subscription payments)",
+      "signup_url": "https://www.make.com/affiliate",
+      "official_url": "https://www.make.com/",
+      "affiliate_url": "",
+      "redirect_slug": "/go/make",
+      "wave": 1,
+      "status": "pending",
+      "free_tier_available": true
+    },
+    "pabbly": {
+      "name": "Pabbly Connect",
+      "category": "Budget Automation & Zapier Alternative",
+      "role": "budget_monetization",
+      "commission": "30% lifetime recurring",
+      "signup_url": "https://www.pabbly.com/affiliates/",
+      "official_url": "https://www.pabbly.com/connect/",
+      "affiliate_url": "",
+      "redirect_slug": "/go/pabbly",
+      "wave": 1,
+      "status": "pending",
+      "free_tier_available": true
+    },
+    "n8n": {
+      "name": "n8n Cloud",
+      "category": "AI Agent & Developer-Friendly Workflow Automation",
+      "role": "primary_monetization",
+      "commission": "30% recurring for 12 months (n8n Cloud)",
+      "signup_url": "https://n8n.io/affiliates/",
+      "official_url": "https://n8n.io/",
+      "affiliate_url": "",
+      "redirect_slug": "/go/n8n",
+      "wave": 2,
+      "status": "pending",
+      "free_tier_available": true
+    },
+    "hostinger": {
+      "name": "Hostinger VPS (Self-Hosted n8n)",
+      "category": "VPS Hosting for Self-Hosted Automation",
+      "role": "self_hosted_bridge",
+      "commission": "40%+ CPA per eligible first purchase (30-day cookie)",
+      "signup_url": "https://www.hostinger.com/affiliates",
+      "official_url": "https://www.hostinger.com/vps-hosting",
+      "affiliate_url": "",
+      "redirect_slug": "/go/hostinger",
+      "wave": 2,
+      "status": "pending",
+      "free_tier_available": false
+    },
+    "softr": {
+      "name": "Softr",
+      "category": "No-Code Portals & AI Business Apps",
+      "role": "secondary_stack",
+      "commission": "25% recurring for 12 months (PartnerStack)",
+      "signup_url": "https://www.softr.io/",
+      "official_url": "https://www.softr.io/",
+      "affiliate_url": "",
+      "redirect_slug": "/go/softr",
+      "wave": 2,
+      "status": "pending",
+      "free_tier_available": true
+    },
+    "zapier": {
+      "name": "Zapier",
+      "category": "Anchor Competitor / High-Intent Traffic Magnet",
+      "role": "traffic_anchor",
+      "commission": "N/A (used as benchmark anchor to convert high-intent traffic)",
+      "signup_url": "",
+      "official_url": "https://zapier.com/",
+      "affiliate_url": "",
+      "redirect_slug": "/go/zapier",
+      "wave": 0,
+      "status": "reference_only",
+      "free_tier_available": true
+    }
+  }
+}
