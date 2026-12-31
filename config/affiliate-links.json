@@ -10,10 +10,10 @@
       "commission": "35% recurring for 12 months (subscription payments)",
       "signup_url": "https://www.make.com/affiliate",
       "official_url": "https://www.make.com/",
-      "affiliate_url": "",
+      "affiliate_url": "https://www.make.com/en/register?pc=flowbench26",
       "redirect_slug": "/go/make",
       "wave": 1,
-      "status": "pending",
+      "status": "approved_standby",
       "free_tier_available": true
     },
     "pabbly": {
