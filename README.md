@@ -27,7 +27,7 @@
 | [`02-compliance/01-de-en-compliance-checkliste.md`](02-compliance/01-de-en-compliance-checkliste.md) | Pflicht-Checkliste für Wohnsitz DE + englischen Affiliate-Kanal | ✅ Phase 1 fertig |
 | [`02-compliance/02-disclosure-und-impressum-vorlagen.md`](02-compliance/02-disclosure-und-impressum-vorlagen.md) | Kopierfertige FTC-, YouTube-, Website-, Impressum- & Privacy-Vorlagen | ✅ Phase 1 fertig |
 | [`config/affiliate-links.json`](config/affiliate-links.json) | Zentrale Link-Steuerung (alle Programme an 1 Ort, sauber getrennt nach Status) | ✅ Phase 1 fertig |
-| [`site/`](site/README.md) | Kostenlose Vergleichs-Website + interaktiver Zapier/Make/n8n-Kosten-Rechner + `/go/`-Redirects & GitHub-Pages-Workflow | ✅ Phase 2 fertig |
+| `site/` | Statische Vergleichs-Website & GitHub Pages *(auf Wunsch gelöscht & offline genommen)* | 🗑️ Gelöscht |
 | [`03-prompts-und-workflows/`](03-prompts-und-workflows/README.md) | KI-Prompt-Bibliothek (Recherche, Benchmark-Design, Skripte, SEO, Thumbnails) + 0-€-Video/TTS-SOP | ✅ Phase 3 fertig |
 | [`04-content-pipeline/`](04-content-pipeline/README.md) | Flaggschiff-Benchmark #01 (Test-Protokoll, EN-Skript, Upload-Kit, 2 Shorts) & 4-Wochen-Plan | ✅ Phase 3 fertig |
 | [`05-tracking/`](05-tracking/README.md) | KPI-, Klick-, Programm- & Einnahmen-Tracker (CSV) + 30-Min.-Monatsreview-Routine | ✅ Phase 4 fertig |
