@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowBench — Zapier vs. Make.com vs. n8n Cost Calculator &amp; AI Automation Benchmarks (2026)</title>
+  <meta name="description" content="Independent 2026 cost calculator and reproducible workflow benchmarks comparing Zapier, Make.com, n8n Cloud, Self-Hosted n8n on Hostinger VPS, and Pabbly Connect.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <span class="brand-mark">FB</span>
+        <span>FlowBench</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#calculator">Cost Calculator</a>
+        <a href="#benchmark">1,000-Lead Benchmark</a>
+        <a href="#verdict">3-Way Verdict</a>
+        <a href="#templates">Free Templates</a>
+        <a href="imprint.html">Legal Notice</a>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="disclosure-bar" aria-label="Transparency disclosure">
+    <div class="container">
+      <span id="disclosure-banner-text">
+        <strong>Independent Benchmark Mode:</strong> Outbound tool buttons currently point to standard official vendor websites while partner links remain paused.
+      </span>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">FlowBench Lab · Benchmark #01 · Audited Dec 2026</p>
+        <h1>Zapier vs. Make.com vs. n8n: What 1,000 AI Lead Workflows Actually Cost</h1>
+        <p class="hero-lead">
+          No recycled pricing-page summaries. We run the exact same 5-step AI lead enrichment workflow across every automation platform, count real tasks, credits, and executions, and publish the full cost math and free templates.
+        </p>
+        <div class="hero-actions">
+          <a href="#calculator" class="btn btn-primary" id="hero-calc-cta">Calculate Your Monthly Bill</a>
+          <a href="#templates" class="btn btn-secondary" id="hero-templates-cta">Download Free Workflow JSON</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Flagship Workload</span>
+            <span class="meta-value">1,000 Leads · 5 Steps / Run</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Pricing Units Audited</span>
+            <span class="meta-value">Tasks vs. Credits vs. Executions</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Tools Compared</span>
+            <span class="meta-value">Zapier, Make, n8n, Hostinger VPS, Pabbly</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Editorial Policy</span>
+            <span class="meta-value">100% Independent · Zero Paid Rankings</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Interactive Audit Tool</p>
+          <h2>Real Automation Cost Calculator (2026 Tiers)</h2>
+          <p class="section-desc">
+            Dial in your monthly workflow runs and number of steps. Because Zapier bills per task, Make bills per credit (including triggers), and n8n bills per full execution, multi-step AI workflows diverge dramatically at scale.
+          </p>
+        </div>
+
+        <div class="calc-panel">
+          <div class="calc-toolbar">
+            <div class="preset-group" role="group" aria-label="Workload presets">
+              <button type="button" class="preset-btn" data-runs="100" data-steps="4">100 Solo</button>
+              <button type="button" class="preset-btn active" data-runs="1000" data-steps="5">1,000 AI Leads (Flagship)</button>
+              <button type="button" class="preset-btn" data-runs="5000" data-steps="7">5,000 Agency</button>
+              <button type="button" class="preset-btn" data-runs="15000" data-steps="10">15,000 Scale</button>
+            </div>
+            <div class="billing-toggle" role="group" aria-label="Billing cycle">
+              <button type="button" class="toggle-btn active" id="billing-annual" data-billing="annual">Annual Billing</button>
+              <button type="button" class="toggle-btn" id="billing-monthly" data-billing="monthly">Monthly Billing</button>
+            </div>
+          </div>
+
+          <div class="calc-controls">
+            <div class="control-box">
+              <div class="control-top">
+                <label class="control-label" for="runs-slider">Monthly Workflow Runs</label>
+                <span class="control-readout" id="runs-value">1,000 runs / mo</span>
+              </div>
+              <input type="range" id="runs-slider" min="100" max="25000" step="100" value="1000">
+              <p class="control-hint">Example: 1,000 inbound leads, webhook events, or AI ticket classifications per month.</p>
+            </div>
+
+            <div class="control-box">
+              <div class="control-top">
+                <label class="control-label" for="steps-slider">Steps per Workflow</label>
+                <span class="control-readout" id="steps-value">5 steps / workflow</span>
+              </div>
+              <input type="range" id="steps-slider" min="2" max="15" step="1" value="5">
+              <p class="control-hint">Flagship 5-step test: Webhook Trigger → Clean Data → LLM Enrich → Router → CRM/Sheet.</p>
+            </div>
+          </div>
+
+          <div class="recommendation-banner" aria-live="polite">
+            <div class="recommendation-text" id="recommendation-text">Calculating optimal stack...</div>
+            <div class="recommendation-savings" id="recommendation-savings"></div>
+          </div>
+
+          <div class="results-list" id="calc-results"></div>
+
+          <p class="calc-footnote">
+            Notes: Estimates reflect published 2026 USD subscription tiers excluding external LLM API token fees (OpenAI/Anthropic), which are identical across tools when using your own API key. Hostinger VPS shows introductory multi-month vs. standard monthly estimates; renewal pricing is higher and requires basic Docker self-management.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benchmark">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Flagship Benchmark #01</p>
+          <h2>Side-by-Side Breakdown: 1,000 AI Lead Workflows (5 Steps)</h2>
+          <p class="section-desc">
+            Every platform ran the same business automation: receive webhook payload, normalize company fields, call an LLM to score lead fit (JSON output), branch on score, and write to Google Sheets/CRM.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="bench-table">
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>Billing Unit</th>
+                <th>Units for 1K Leads</th>
+                <th>Monthly Cost (Annual)</th>
+                <th>Free Tier Limit</th>
+                <th>AI Agent Depth</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Self-Hosted n8n (Hostinger VPS)</strong></td>
+                <td>Fixed server (unmetered)</td>
+                <td class="mono-num">1,000 runs</td>
+                <td class="mono-num">~$6.99/mo*</td>
+                <td>Free locally (Docker)</td>
+                <td>Native AI Agent &amp; LangChain nodes</td>
+              </tr>
+              <tr>
+                <td><strong>Make.com</strong></td>
+                <td>Credits (1 per module)</td>
+                <td class="mono-num">5,000 credits</td>
+                <td class="mono-num">$12.00/mo</td>
+                <td>1,000 credits / 2 active</td>
+                <td>Visual HTTP + OpenAI/Claude modules</td>
+              </tr>
+              <tr>
+                <td><strong>Pabbly Connect</strong></td>
+                <td>Tasks (actions only)</td>
+                <td class="mono-num">4,000 tasks</td>
+                <td class="mono-num">$16.00/mo</td>
+                <td>100 tasks / mo</td>
+                <td>Standard API &amp; OpenAI steps</td>
+              </tr>
+              <tr>
+                <td><strong>n8n Cloud</strong></td>
+                <td>Executions (1 per run)</td>
+                <td class="mono-num">1,000 execs</td>
+                <td class="mono-num">$20.00/mo</td>
+                <td>14-day Cloud trial</td>
+                <td>Native AI Agents, tools &amp; memory</td>
+              </tr>
+              <tr>
+                <td><strong>Zapier (Baseline)</strong></td>
+                <td>Tasks (actions only)</td>
+                <td class="mono-num">4,000 tasks</td>
+                <td class="mono-num">$89.00/mo</td>
+                <td>100 tasks / 2-step only</td>
+                <td>Built-in AI steps (model-tier task burn)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="audit-grid">
+          <article class="audit-card">
+            <h3>Trap #1: Zapier's Step Multiplier</h3>
+            <p>A 5-step lead workflow consumes 4 tasks per lead (4,000 tasks/month), immediately pushing you past the 2,000-task tier into $89/mo annual ($133.50 monthly) — before any multi-task AI model surcharges.</p>
+          </article>
+          <article class="audit-card">
+            <h3>Trap #2: Make's Trigger Credits</h3>
+            <p>Make is roughly 4–7x cheaper than Zapier, but every module — including polling triggers and data routers — burns credits. Watch high-frequency polling schedules so idle checks don't drain your 10,000 credits.</p>
+          </article>
+          <article class="audit-card">
+            <h3>Trap #3: n8n Cloud Execution Stops</h3>
+            <p>n8n Cloud shines on complex 10–25 step AI workflows because 1 entire run = 1 execution. However, hitting the 2,500 Starter cap pauses workflows until reset unless you upgrade to Pro (10,000 executions).</p>
+          </article>
+          <article class="audit-card">
+            <h3>Trap #4: VPS Renewal &amp; Maintenance</h3>
+            <p>Self-hosting n8n on a Hostinger KVM 2 VPS slashes costs to single digits with zero execution caps, but promotional pricing renews higher after term 1 and you own Docker updates and backups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="verdict">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Decision Framework</p>
+          <h2>Which Platform Should You Pick? (The 3-Way Verdict)</h2>
+          <p class="section-desc">
+            Don't pick a tool because of hype. Match your choice to how much technical control you want and how complex your AI workflows will become over the next 12 months.
+          </p>
+        </div>
+
+        <div class="verdict-grid">
+          <article class="verdict-card">
+            <div>
+              <p class="verdict-kicker">Path 01 · Fastest Visual Migration</p>
+              <h3>Choose Make.com</h3>
+              <p>Best if you are escaping Zapier's bill and want a polished visual builder with zero server management.</p>
+              <ul class="verdict-list">
+                <li>$12/mo (annual) covers 10,000 credits</li>
+                <li>Generous 1,000-credit free tier to test real workflows</li>
+                <li>Fastest onboarding for non-technical ops &amp; marketers</li>
+              </ul>
+            </div>
+            <a href="go/make/" target="_blank" rel="noopener sponsored" class="btn btn-primary" id="verdict-make-cta">Start Free on Make.com</a>
+          </article>
+
+          <article class="verdict-card">
+            <div>
+              <p class="verdict-kicker">Path 02 · Managed AI Agents</p>
+              <h3>Choose n8n Cloud</h3>
+              <p>Best if you build complex 8–20 step AI agents, branching loops, and tool-calling pipelines without touching Linux.</p>
+              <ul class="verdict-list">
+                <li>Billed per workflow run, not per step</li>
+                <li>Native AI Agent, Vector Store &amp; JS/Python code nodes</li>
+                <li>Zero DevOps: SSL, updates &amp; uptime managed for you</li>
+              </ul>
+            </div>
+            <a href="go/n8n/" target="_blank" rel="noopener sponsored" class="btn btn-primary" id="verdict-n8n-cta">Explore n8n Cloud</a>
+          </article>
+
+          <article class="verdict-card">
+            <div>
+              <p class="verdict-kicker">Path 03 · Maximum ROI &amp; Scale</p>
+              <h3>Self-Host n8n on Hostinger VPS</h3>
+              <p>Best for agencies and technical builders running 5,000+ monthly workflows who want predictable flat-rate costs.</p>
+              <ul class="verdict-list">
+                <li>One-click n8n Docker template on KVM 2 (8 GB RAM)</li>
+                <li>No artificial execution limits or per-step billing</li>
+                <li>Full data residency and self-owned API keys</li>
+              </ul>
+            </div>
+            <a href="go/hostinger/" target="_blank" rel="noopener sponsored" class="btn btn-primary" id="verdict-hostinger-cta">See Hostinger n8n VPS</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="templates">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Proof of Work · Free Assets</p>
+          <h2>Reproduce Our Benchmark Yourself (Free Downloads)</h2>
+          <p class="section-desc">
+            Every FlowBench video comes with the exact blueprint and spreadsheet math we used — no email wall required.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card">
+            <div>
+              <h3>n8n Starter Workflow: 5-Step AI Lead Scorer (.json)</h3>
+              <p>Import directly into n8n Cloud or local/VPS n8n. Includes Webhook trigger, data cleaner, LLM JSON scoring prompt, score router, and CRM/Sheet output placeholder.</p>
+            </div>
+            <div>
+              <a href="downloads/flowbench-ai-lead-enrichment-n8n.json" download class="btn btn-secondary" id="download-n8n-json">Download n8n JSON Template</a>
+            </div>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <h3>2026 Pricing &amp; Unit Audit Sheet (.csv)</h3>
+              <p>Open in Google Sheets or Excel to verify our 100 / 1,000 / 5,000 / 15,000 lead calculations across Zapier, Make.com, n8n Cloud, Hostinger VPS, and Pabbly Connect.</p>
+            </div>
+            <div>
+              <a href="downloads/flowbench-pricing-audit-2026.csv" download class="btn btn-secondary" id="download-audit-csv">Download Pricing Audit CSV</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>FlowBench</strong> — Independent No-Code &amp; AI Workflow Automation Benchmarks.<br>
+        <span>Built for reproducible cost audits, zero-fluff comparisons, and free workflow blueprints.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#calculator">Calculator</a>
+        <a href="#benchmark">Benchmarks</a>
+        <a href="imprint.html">Legal Notice / Impressum</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
