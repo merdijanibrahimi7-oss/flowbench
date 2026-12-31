@@ -46,7 +46,7 @@ Lege diese 4 englischen Boards an (jeder Board-Titel enthält ein echtes Such-Ke
   > `Stop guessing between Zapier, Make.com, and n8n. Pick Make.com for fast visual migrations ($12/mo), n8n Cloud for managed multi-step AI agents ($20/mo), or self-hosted n8n on VPS for flat-rate agency scale (~$7/mo). Compare all 5 tools live on FlowBench. #NoCode #WorkflowAutomation #AIAgents #SaaSComparison`
 - **Alt-Text:** `3-way decision guide comparing Make.com, n8n Cloud, and Self-Hosted n8n VPS for business automation.`
 
-### Pin #3 — Kostenloses Template-Asset (starker Speicher-Magnet!)
+### Pin #3 — Kostenloses Template-Asset (starker Speicher-Magnet! Fertige Grafik: `pin-03-n8n-template.jpg`)
 - **Board:** `n8n Workflows & Free JSON Templates`
 - **Ziel-URL:** `https://merdijanibrahimi7-oss.github.io/flowbench/#templates`
 - **Titel:** `Free 5-Step AI Lead Scorer Workflow (Importable n8n JSON Template)`
@@ -54,7 +54,7 @@ Lege diese 4 englischen Boards an (jeder Board-Titel enthält ein echtes Such-Ke
   > `Download our free 5-step n8n JSON workflow: Webhook Trigger -> Normalize Lead -> LLM Fit Scoring -> Score Router -> CRM Output. Includes our 2026 pricing audit CSV comparing Zapier, Make, n8n, and Pabbly. Instant free download, zero email wall. #n8nTemplates #AIWorkflows #LeadGeneration #AutomationBlueprint`
 - **Alt-Text:** `Free downloadable 5-step AI lead enrichment n8n JSON workflow blueprint from FlowBench.`
 
-### Pin #4 — Die 4 versteckten Pricing-Fallen
+### Pin #4 — Die 4 versteckten Pricing-Fallen (fertige Grafik: `pin-04-pricing-traps.jpg`)
 - **Board:** `Zapier Alternatives & Cost Calculators`
 - **Ziel-URL:** `https://merdijanibrahimi7-oss.github.io/flowbench/#benchmark`
 - **Titel:** `4 Hidden Automation Pricing Traps (Zapier, Make & n8n Audited)`
@@ -62,7 +62,7 @@ Lege diese 4 englischen Boards an (jeder Board-Titel enthält ein echtes Such-Ke
   > `Before you upgrade your automation plan, check these 4 hidden traps: Zapier's per-step task multiplier, Make.com's polling trigger credits, n8n Cloud's hard execution caps, and VPS renewal rates. Read the full 2026 side-by-side audit on FlowBench. #AutomationTips #SmallBusinessTools #NoCodeAutomation #ZapierPricing`
 - **Alt-Text:** `Checklist of 4 hidden 2026 pricing traps across Zapier, Make.com, n8n Cloud, and VPS self-hosting.`
 
-### Pin #5 — Agentur-Skalierung (5.000 & 15.000 Runs)
+### Pin #5 — Agentur-Skalierung (5.000 & 15.000 Runs · fertige Grafik: `pin-05-agency-scale.jpg`)
 - **Board:** `No-Code Business & Agency Automation Stacks`
 - **Ziel-URL:** `https://merdijanibrahimi7-oss.github.io/flowbench/#calculator`
 - **Titel:** `5,000 AI Workflows/Month: Why Zapier Hits $289+ While n8n Stays Under $50`
