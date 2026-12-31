@@ -38,7 +38,7 @@ Lege diese 4 englischen Boards an (jeder Board-Titel enthält ein echtes Such-Ke
   > `Running 1,000 five-step AI lead workflows costs $89/mo on Zapier (annual), $12/mo on Make.com, $20/mo on n8n Cloud, or ~$7/mo self-hosted on a VPS. Use our free interactive 2026 automation cost calculator to check your exact monthly run volume — no signup required. #AIAutomation #ZapierAlternative #MakeCom #n8n #NoCodeTools`
 - **Alt-Text:** `2026 cost comparison infographic showing 1,000 AI workflows at $89 per month on Zapier versus $12 on Make.com and $7 on self-hosted n8n VPS.`
 
-### Pin #2 — Der 3-Wege-Spickzettel („Decision Cheat Sheet“)
+### Pin #2 — Der 3-Wege-Spickzettel („Decision Cheat Sheet“, fertige Grafik: `pin-02-3-way-decision-guide.jpg`)
 - **Board:** `AI Workflow Automation Tools & Comparisons`
 - **Ziel-URL:** `https://merdijanibrahimi7-oss.github.io/flowbench/#verdict`
 - **Titel:** `Which AI Automation Tool Should You Pick in 2026? (3-Way Cheat Sheet)`
