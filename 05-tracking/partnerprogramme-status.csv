@@ -1,6 +1,6 @@
 Program,Wave,Commission_Model,Cookie_Days,Payout_Method,Min_Payout,Signup_URL,Application_Status,W8BEN_Tax_Done,Redirect_Slug,Link_Status,Notes
 Make.com,1,35% recurring (12 mo),Direct/Account,Wise,USD 100 + 3 paying users,https://www.make.com/affiliate,approved,no,/go/make,approved_standby,Code: flowbench26 — ready to switch live once DE imprint/compliance is complete
-Pabbly Connect,1,30% lifetime recurring,365,PayPal/Bank,Check Dashboard,https://www.pabbly.com/affiliates/,not_applied,no,/go/pabbly,pending,Budget Zapier alternative with lifetime recurring payouts
+Pabbly Connect,1,30% lifetime recurring (20% LTD),365,PayPal,USD 50 (Net 60),https://www.pabbly.com/affiliates/,applied,no,/go/pabbly,pending,Applied 2026-12-31 on payments.pabbly.com — currently under review
 n8n Cloud,2,30% recurring (12 mo),90,PayPal/Wise,EUR 100,https://n8n.io/affiliates/,not_applied,no,/go/n8n,pending,Apply after publishing 3-5 real n8n benchmarks + live FlowBench site
 Hostinger VPS,2,40%+ CPA first purchase,30,PayPal/Bank,USD 100,https://www.hostinger.com/affiliates,not_applied,no,/go/hostinger,pending,Highlight Self-Hosted n8n VPS guides & cost calculator in application
 Softr,2,25% recurring (12 mo),90,PartnerStack,USD 25,https://www.softr.io/,not_applied,no,/go/softr,pending,Secondary no-code frontend/portal stack via PartnerStack
