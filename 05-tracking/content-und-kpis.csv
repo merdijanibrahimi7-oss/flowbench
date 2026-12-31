@@ -1,0 +1,5 @@
+Benchmark_ID,Title,Target_Keyword,Status,Publish_Date,YouTube_URL,Views_7d,Views_30d,CTR_Pct,Avg_Retention_Pct,Site_Clicks_30d,Free_Signups_30d,Paid_Conversions_30d,Est_MRR_USD,Next_Action
+FB-01,Zapier vs Make vs n8n: Real Cost for 1000 AI Workflows (2026),zapier vs make vs n8n pricing 2026,ready_to_record,,https://merdijanibrahimi7-oss.github.io/flowbench/,0,0,0.0,0.0,0,0,0,0.00,Run 0-EUR test protocol & record 8 OBS clips
+FB-02,n8n Cloud vs Self-Hosted n8n on VPS: True Monthly Cost,n8n cloud vs self hosted cost,planned,,,0,0,0.0,0.0,0,0,0,0.00,Build Docker vs Cloud cost breakdown in Week 3
+FB-03,Make.com vs n8n for AI Agents: Cost & Reliability Test,make vs n8n ai agents,planned,,,0,0,0.0,0.0,0,0,0,0.00,Test multi-step AI agent loop in Week 4 + apply Wave 2
+FB-04,Zapier Pricing Traps: Pabbly vs Make vs n8n at 5000 Runs,zapier alternative cheap 2026,planned,,,0,0,0.0,0.0,0,0,0,0.00,Audit 5000-run tier jumps in Week 5

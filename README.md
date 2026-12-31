@@ -30,7 +30,7 @@
 | [`site/`](site/README.md) | Kostenlose Vergleichs-Website + interaktiver Zapier/Make/n8n-Kosten-Rechner + `/go/`-Redirects & GitHub-Pages-Workflow | ✅ Phase 2 fertig |
 | [`03-prompts-und-workflows/`](03-prompts-und-workflows/README.md) | KI-Prompt-Bibliothek (Recherche, Benchmark-Design, Skripte, SEO, Thumbnails) + 0-€-Video/TTS-SOP | ✅ Phase 3 fertig |
 | [`04-content-pipeline/`](04-content-pipeline/README.md) | Flaggschiff-Benchmark #01 (Test-Protokoll, EN-Skript, Upload-Kit, 2 Shorts) & 4-Wochen-Plan | ✅ Phase 3 fertig |
-| [`05-tracking/`](05-tracking/README.md) | KPI-, Klick-, Programm- & Einnahmen-Tracker (CSV/JSON) | ⏳ Phase 4 |
+| [`05-tracking/`](05-tracking/README.md) | KPI-, Klick-, Programm- & Einnahmen-Tracker (CSV) + 30-Min.-Monatsreview-Routine | ✅ Phase 4 fertig |
 
 ---
 

@@ -1,0 +1,4 @@
+Month,Program,Gross_Payout_USD,Exchange_Rate_EUR,Net_EUR,Invoice_Receipt_Saved,Expenses_EUR,Reinvestment_Milestone,Notes
+2027-01,All Programs,0.00,0.92,0.00,n/a,0.00,Bootstrap 0 EUR (Build Benchmarks #01-#04),Focus on production routine & website traffic
+2027-02,Make.com,0.00,0.92,0.00,n/a,0.00,Trigger >= 15 EUR -> Buy Custom Domain (.com/.io),Replace with real payout once Wave 1 converts
+2027-03,All Programs,0.00,0.92,0.00,n/a,0.00,Trigger >= 100 EUR/mo -> Optional Commercial TTS,Track every credit note PDF for German tax records
