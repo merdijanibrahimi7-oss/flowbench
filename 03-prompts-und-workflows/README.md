@@ -1,8 +1,7 @@
-# Phase 3 — KI-Prompt- & Workflow-Bibliothek
+# Phase 3 — KI-Prompt- & Workflow-Bibliothek (✅ Fertig)
 
-In **Phase 3** sammeln wir hier deine wiederverwendbaren KI-Prompts für den Wochen-Workflow (5–10 Std./Woche):
-1. Kauf-Intent-Keyword- & Fragen-Recherche (YouTube + Google + Reddit)
-2. Reproduzierbares Benchmark-Testdesign (einheitliche Mess-Kriterien)
-3. YouTube-Skript-Generator im Anti-KI-Slop-Format (Hook, Beweis, Kosten-Matrix, 3-Wege-Empfehlung)
-4. Thumbnail-Konzept & CTR-Titel-Varianten
-5. Repurposing: 1 Test → YouTube-Video + Website-Vergleich + 2 Shorts
+Wiederverwendbare Prompts und Produktions-SOP für deinen 5–10-Stunden-Wochenrhythmus ohne Budget:
+
+- [`01-kauf-intent-keyword-recherche.md`](01-kauf-intent-keyword-recherche.md) — High-Intent-Themen-Generator, Reddit-Schmerzpunkt-Miner & strenger GO/SKIP-Filter.
+- [`02-benchmark-und-skript-prompts.md`](02-benchmark-und-skript-prompts.md) — Anti-KI-Slop-Skript-Generator (auf deinen echten Messdaten), High-CTR-Titel/Thumbnail-Prompts & 1-zu-3-Repurposing.
+- [`03-0-euro-video-und-tts-workflow.md`](03-0-euro-video-und-tts-workflow.md) — Konkrete 0-€-SOP für OBS Studio, rechtssichere KI-Stimmen (Clipchamp / Open-Source-TTS), Schnitt-Rhythmus & Upload-Checkliste.

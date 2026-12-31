@@ -1,5 +1,7 @@
-# Phase 3 — Content-Pipeline & Flaggschiff-Benchmark #1
+# Phase 3 — Content-Pipeline & Flaggschiff-Benchmark #01 (✅ Fertig)
 
-In **Phase 3** legen wir hier die konkreten Produktions-Templates und das komplette Paket für deinen ersten Benchmark ab:
-- `flaggschiff-01-zapier-vs-make-vs-n8n/` (Test-Protokoll, Mess-Tabelle, englisches YouTube-Skript, OBS-Aufnahme-Checkliste, Upload-Metadaten)
-- 4-Wochen-Redaktionsplan für Benchmarks #1 bis #4
+- [`00-redaktionsplan-woche-1-bis-4.md`](00-redaktionsplan-woche-1-bis-4.md) — 4-Wochen-Publikationsplan für Benchmarks #01 bis #04 inkl. 7,5-Std.-Wochenstruktur.
+- **Flaggschiff-Paket #01 — Zapier vs. Make.com vs. n8n (1,000 AI Lead Workflows):**
+  - [`01-test-protokoll-und-messblatt.md`](flaggschiff-01-zapier-vs-make-vs-n8n/01-test-protokoll-und-messblatt.md) — Reproduzierbarer 0-€-Testaufbau, `curl`-Payload, Messblatt & 8-Clip-OBS-Shot-List.
+  - [`02-youtube-skript-en.md`](flaggschiff-01-zapier-vs-make-vs-n8n/02-youtube-skript-en.md) — Fertiges englisches TTS-Skript (ca. 8–9 Min.) mit synchronen `[OBS CUE]`-Regieanweisungen.
+  - [`03-upload-paket-titel-thumbnail-seo.md`](flaggschiff-01-zapier-vs-make-vs-n8n/03-upload-paket-titel-thumbnail-seo.md) — 5 High-CTR-Titel, 3 Thumbnail-Konzepte, fertige YouTube-Beschreibung, angepinnter Kommentar & 2 YouTube-Shorts-Skripte.
